@@ -9,7 +9,7 @@ change. The breaking changes are below, each with a migration step.
 
 | Change | Action |
 | --- | --- |
-| Minimum PHP is now **8.1** | Run on PHP 8.1+ |
+| Minimum PHP is now **8.2** | Run on PHP 8.2+ |
 | `resolve()` returns a `Route` object, not an array | Use the `Route` getters |
 | `INITPHP_ROUTER_CURRENT_*` constants removed | Use the `getCurrent*()` methods |
 | Middleware returning `null` halts (no `exit()`) | Review middleware that returned `null` |
@@ -17,9 +17,10 @@ change. The breaking changes are below, each with a migration step.
 | Client IP is read from `$_SERVER` | Verify your proxy setup |
 | The container must implement PSR-11 | Pass a `ContainerInterface` |
 
-## PHP 8.1+
+## PHP 8.2+
 
-The minimum supported PHP version is **8.1**. Update your environment and your
+The minimum supported PHP version is **8.2** (the 2.x releases required 8.1; support
+for 8.1 was dropped in 3.0.0). Update your environment and your
 `composer.json` constraints accordingly.
 
 ## `resolve()` returns a `Route`

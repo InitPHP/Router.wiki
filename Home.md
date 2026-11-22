@@ -1,4 +1,4 @@
-# InitPHP Router — Wiki
+# InitPHP Router — Documentation
 
 Welcome to the official documentation for **`initphp/router`** — a fast,
 framework-agnostic HTTP router for PHP. It turns an incoming
@@ -11,11 +11,11 @@ composer require initphp/router
 ```
 
 ```php
-use InitPHP\HTTP\Message\{Request, Response};
+use InitPHP\HTTP\Message\{ServerRequest, Response};
 use InitPHP\HTTP\Emitter\Emitter;
 use InitPHP\Router\Router;
 
-$router = new Router(Request::createFromGlobals(), new Response());
+$router = new Router(ServerRequest::createFromGlobals(), new Response());
 
 $router->get('/', fn () => 'Hello World!');
 $router->get('/posts/{id}', fn ($id) => 'Post #' . $id);
@@ -23,7 +23,7 @@ $router->get('/posts/{id}', fn ($id) => 'Post #' . $id);
 (new Emitter())->emit($router->dispatch());
 ```
 
-> The examples in this wiki use [InitPHP HTTP](https://github.com/InitPHP/HTTP)
+> The examples in this documentation use [InitPHP HTTP](https://github.com/InitPHP/HTTP)
 > for concreteness, but any PSR-7 request/response implementation works.
 
 ## What it does
@@ -43,7 +43,7 @@ $router->get('/posts/{id}', fn ($id) => 'Post #' . $id);
 
 ## Requirements
 
-- **PHP 8.1+**
+- **PHP 8.2+**
 - A PSR-7 HTTP message implementation and a PSR-7 emitter
 - Optional: a [PSR-11](https://www.php-fig.org/psr/psr-11/) container for service resolution
 

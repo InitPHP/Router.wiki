@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- PHP **8.1** or later
+- PHP **8.2** or later
 - A [PSR-7](https://www.php-fig.org/psr/psr-7/) HTTP message implementation
 - A PSR-7 emitter (to send the response to the client)
 
@@ -12,7 +12,7 @@
 composer require initphp/router
 ```
 
-The router does **not** ship a PSR-7 implementation — bring your own. The wiki
+The router does **not** ship a PSR-7 implementation — bring your own. The documentation
 uses [InitPHP HTTP](https://github.com/InitPHP/HTTP):
 
 ```bash
