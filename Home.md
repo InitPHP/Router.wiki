@@ -40,6 +40,8 @@ $router->get('/posts/{id}', fn ($id) => 'Post #' . $id);
 | Serve files and directories | [Static File Links](Static-File-Links) |
 | Custom 404 handling and the exception hierarchy | [Error Handling](Error-Handling) · [Exceptions](Exceptions) |
 | Cache the compiled route table | [Caching](Caching) |
+| Liveness and readiness probe endpoints | [Health Checks](Health-Checks) |
+| CI gate for the probe endpoints | [Readiness Linter](Readiness-Linter) |
 
 ## Requirements
 

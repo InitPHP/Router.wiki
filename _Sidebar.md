@@ -18,6 +18,8 @@
 - [Static File Links](Static-File-Links)
 - [Error Handling](Error-Handling)
 - [Caching](Caching)
+- [Health Checks](Health-Checks)
+- [Readiness Linter](Readiness-Linter)
 
 **Reference**
 - [API Reference](API-Reference)
