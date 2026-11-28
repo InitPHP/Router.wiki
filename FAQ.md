@@ -59,7 +59,8 @@ $router->group('/admin', function (Router $route) {
 }, ['middleware' => [AuthMiddleware::class]]);
 ```
 
-See [Middleware](Middleware).
+Middleware options accumulate across nested groups and routes; see
+[Group middleware](Middleware#group-middleware).
 
 ## Behaviour
 
